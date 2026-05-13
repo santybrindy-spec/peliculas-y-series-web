@@ -1,0 +1,410 @@
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <script src="script.js"></script>
+<header>
+  <header>
+    <h2>Peliculas Mas Esperadas</h2>
+  
+    <nav>
+      <a href="#peliculas">Películas</a>
+      <a href="#series">Series</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+
+<div class="trailersn">
+
+<video width="500" controls>
+  <source src="trailers\odyssey.mp4.mp4" type="video/mp4">
+</video>
+<video width="500" controls>
+  <source src="trailers\SPIDER-MAN4BrandNewDay.mp4.mp4">
+</video>
+
+<video width="500" controls>
+  <source src="trailers\TheTournamentIgnitesMORTALKOMBAT2.mp4.mp4">
+</video>
+
+</div>
+<section id="peliculas">
+<h1>Escoge una Pelicula</h1>
+</header>
+
+<main>
+<input type="text" id="searchMovie" placeholder="Busar Pelicula..." onkeyup="buscador()">
+
+<div class="filtros">
+
+  <button onclick="filtrarPeliculas('todos')">
+    Todos
+  </button>
+
+  <button onclick="filtrarPeliculas('superheroes')">
+    Superhéroes
+  </button>
+
+  <button onclick="filtrarPeliculas('crimen')">
+    Crimen
+  </button>
+
+  <button onclick="filtrarPeliculas('terror')">
+    Terror
+  </button>
+
+  <button onclick="filtrarPeliculas('aventura')">
+    Aventura
+  </button>
+
+</div>
+
+
+
+<!-- FILA SPIDERMAN -->
+
+<div class="poster">
+
+  <div class="pelicula" data-genero="superheroes">
+<a href="spiderman1.html">
+<img src="https://i.pinimg.com/564x/9f/92/bb/9f92bb00d541408a8a511ec5a8c892df.jpg"alt="Spider-man1" title="Spider-man1">
+</a>
+<div class="nombre">Spider-Man 1 <span class="rating">⭐ 7.4</span></div>
+</div>
+
+<div class="pelicula" data-genero="superheroes">
+<a href="spiderman2.html">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCGSU19W7ylmklBJ6dz7sICw3C_tkaxAnQVg&s"alt="Spider-man2" title="Spider-man2">
+</a>
+<div class="nombre">Spider-Man 2 <span class="rating">⭐ 7.5</span></div>
+</div>
+
+<div class="pelicula" data-genero="superheroes">
+<a href="spiderman3.html">
+<img src="https://i.pinimg.com/736x/aa/79/f6/aa79f620b9766c80669e287a2ae9f8cd.jpg"alt="Spider-man3" title="Spider-man3">
+</a>
+<div class="nombre">Spider-Man 3 <span class="rating">⭐ 6.3</span></div>
+</div>
+
+</div>
+
+<!-- FILA VOLVER AL FUTURO -->
+
+<div class="poster">
+
+  <div class="pelicula" data-genero="aventura">
+<a href="volver al futuro.html">
+<img src="https://static.posters.cz/image/1300/152504.jpg" alt="Volver al Futuro" title="Volver al Futuro">
+</a>
+<div class="nombre">Back to the Future <span class="rating">⭐ 8.8</span></div>
+</div>
+
+<div class="pelicula" data-genero="aventura">
+<a href="volver al futuro2.html">
+<img src="https://m.media-amazon.com/images/M/MV5BMTNlOTRmOTEtMTAyMi00NjFiLTk3NDMtNWI0YzA3ZTZlYjZiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"alt="Volver al Futuro2" title="Volver al Futuro2"> 
+</a>
+<div class="nombre">Back to the Future 2 <span class="rating">⭐ 7.8</span></div>
+</div>
+
+<div class="pelicula" data-genero="aventura">
+<a href="volver al futuro3.html">
+<img src="https://static.wikia.nocookie.net/bttf/images/4/4e/Back_to_the_Future_Part_III.jpg/revision/latest?cb=20190417012504&path-prefix=es" alt="Volver al Futuro3" title="Volver al Futuro3">
+</a>
+<div class="nombre">Back to the Future 3 <span class="rating">⭐ 7.5</span></div>
+</div>
+
+</div>
+<!-- FILA BATMAN DARK KNIGHT-->
+
+<div class="poster batman">
+
+  <div class="pelicula" data-genero="superheroes">
+<a href="Batman Begins.html">
+<img src="https://upload.wikimedia.org/wikipedia/en/a/af/Batman_Begins_Poster.jpg"alt="Batman Begins" title="Batman Begins">
+</a>
+<div class="nombre">Batman Begins <span class="rating">⭐ 8.2</span></div>
+</div>
+
+<div class="pelicula" data-genero="superheroes">
+<a href="Batman Dark knight.html">
+<img src="https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_FMjpg_UX1000_.jpg"alt="Batman Dark knight" title="Batman Dark Knight">
+</a>
+<div class="nombre">Batman Dark knight <span class="rating">⭐ 9.1</span></div>
+</div>
+
+<div class="pelicula" data-genero="superheroes">
+<a href="Batman Dark knight rises.html">
+<img src="https://m.media-amazon.com/images/M/MV5BMTk4ODQzNDY3Ml5BMl5BanBnXkFtZTcwODA0NTM4Nw@@._V1_FMjpg_UX1000_.jpg"alt="Batman Dark knight Rises" title="Batman Dark Knight Rises">
+</a>
+<div class="nombre">Batman Dark knight rises <span class="rating">⭐ 8.4</span></div>
+</div>
+
+</div>
+
+<!-- FILA IT -->
+
+<div class="poster it">
+
+<div class="pelicula" data-genero="terror">
+<a href="IT 1990.html">
+<img src="https://m.media-amazon.com/images/M/MV5BZDFhODExOTctNTFkZS00NjE1LWE2MWMtY2Q1ZThhMGY5NjJkXkEyXkFqcGc@._V1_QL75_UX190_CR0,2,190,281_.jpg"alt="IT 1990" title="IT 1990">
+</a>
+<div class="nombre">IT 1990 <span class="rating">⭐ 6.8</span></div>
+</div>
+
+<div class="pelicula" data-genero="terror">
+<a href="IT Chapter one .html">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdbXLtpf0dZyDCeZOKmbygEaiAKEcXManfow&s"alt="IT (Chapter one)" title="IT (Chapter one)">
+</a>
+<div class="nombre">IT Chapter one <span class="rating">⭐ 7.3</span></div>
+</div>
+
+<div class="pelicula" data-genero="terror">
+<a href="IT Chapter two.html">
+<img src="https://m.media-amazon.com/images/M/MV5BYzUxM2VhOGItZTY2My00OTA4LWI4NjUtMDA5YWJjM2M2NDJjXkEyXkFqcGc@._V1_.jpg"alt="IT (Chapter two)" title="IT (Chapter two)">
+</a>
+<div class="nombre">IT Chapter two <span class="rating">⭐ 6.5</span></div>
+</div>
+
+</div>
+
+<!-- FILA The Godfather -->
+
+<div class="poster The Godfather">
+
+  <div class="pelicula" data-genero="crimen">
+<a href="The Godfather part one.html">
+<img src="https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"alt="The Godfather part one" title="The Godfather part one">
+</a>
+<div class="nombre">The Godfather Part One <span class="rating">⭐ 9.2</span></div>
+</div>
+
+<div class="pelicula" data-genero="crimen">
+<a href="The Godfather part two .html">
+<img src="https://m.media-amazon.com/images/M/MV5BMDIxMzBlZDktZjMxNy00ZGI4LTgxNDEtYWRlNzRjMjJmOGQ1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"alt="The Godfather part two" title="The Godfather part two">
+</a>
+<div class="nombre">The Godfather Part Two<span class="rating">⭐ 9.0</span></div>
+</div>
+
+<div class="pelicula" data-genero="crimen">
+<a href="The Godfather part three.html">
+<img src="https://upload.wikimedia.org/wikipedia/en/5/55/GodfatherIII2.jpg"alt="The Godfather part three" title="The Godfather part three">
+</a>
+<div class="nombre">The Godfather Part Three <span class="rating">⭐ 7.5</span></div>
+</div>
+
+</div>
+
+<!-- FILA Kingsman -->
+
+<div class="poster The Kingsman">
+
+  <div class="pelicula" data-genero="aventura">
+<a href="Kingsman The Secret Service.html">
+<img src="https://m.media-amazon.com/images/M/MV5BYjdlMzc4ZjMtOTY3Yi00NDRlLTk0OTQtNjAzNTkzZTIyZTkzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"alt="Kingsman The Secret Service" title="Kingsman The Secret Service">
+</a>
+<div class="nombre">Kingsman: The Secret Service <span class="rating">⭐ 7.7</span></div>
+</div>
+
+<div class="pelicula" data-genero="aventura">
+<a href="Kingsman The Golden Circle .html">
+<img src="https://m.media-amazon.com/images/M/MV5BMjQ3OTgzMzY4NF5BMl5BanBnXkFtZTgwOTc4OTQyMzI@._V1_FMjpg_UX1000_.jpg"alt="Kingsman The Golden Circle" title="Kingsman The Golden Circle">
+</a>
+<div class="nombre">Kingsman: The Golden Circle <span class="rating">⭐ 6.7</span></div>
+</div>
+
+<div class="pelicula" data-genero="aventura">
+<a href="The King's Man.html">
+<img src="https://m.media-amazon.com/images/M/MV5BNjY3YTY3MGMtMjVmYS00ZmM3LWIxMDAtYWVhZTAyZDMwNmMwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"alt="The King's Man" title="The King's Man">
+</a>
+<div class="nombre">The King's Man <span class="rating">⭐ 6.3</span></div>
+</div>
+
+</div>
+<!-- Aca Termina movies y empieza series -->
+</section>
+<section id="series">
+
+  <h2> Series Mas Esperadas</h2>
+
+<h2> Series Mas Esperadas</h2>
+
+<div class="trailersn">
+
+<video width="500" controls>
+  <source src="trailers\HARRYPOTTERANDTHEPHILOSOPHERSSTONE.mp4.mp4">
+</video>
+
+<video width="500" controls>
+  <source src="trailers\ONEPIECESeason2.mp4.mp4">
+</video>
+
+<video width="500" controls>
+  <source src="trailers\SPIDERNOIR.mp4.mp4">
+</video>
+
+</div>
+
+<h1>Escoge una Serie</h1>
+
+<input type="text" id="searchSerie" class="buscador" placeholder="Buscar Serie..." onkeyup="buscadorSeries()">
+
+<div class="filtros">
+
+  <button onclick="filtrarSeries('todos')">
+    Todos
+  </button>
+
+  <button onclick="filtrarSeries('superheroes')">
+    Superhéroes
+  </button>
+
+  <button onclick="filtrarSeries('crimen')">
+    Crimen
+  </button>
+
+  <button onclick="filtrarSeries('terror')">
+    Terror
+  </button>
+
+  <button onclick="filtrarSeries('aventura')">
+    Aventura
+  </button>
+
+</div>
+
+
+
+<!-- PRIMERA FILA -->
+<div class="poster">
+
+  <div class="serie" data-genero="crimen">
+<a href="Breaking Bad.html">
+<img src="https://m.media-amazon.com/images/M/MV5BMzU5ZGYzNmQtMTdhYy00OGRiLTg0NmQtYjVjNzliZTg1ZGE4XkEyXkFqcGc@._V1_.jpg"alt="Breaking Bad" title="Breaking Bad">
+</a>
+<div class="nombre">Breaking Bad<span class="rating">⭐ 9.5</span></div>
+</div>
+
+<div class="serie" data-genero="crimen">
+<a href="Better Call Saul.html">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRimEHbz4Blzqgcu0-qbS9jHLEKoeuxb7VwXg&s"alt="Better Call Saul" title="Better Call Saul">
+</a>
+<div class="nombre">Better Call Saul<span class="rating">⭐ 9.0</span></div>
+</div>
+
+<div class="serie" data-genero="crimen">
+<a href="Sherlock.html">
+<img src="https://m.media-amazon.com/images/M/MV5BNTQzNGZjNDEtOTMwYi00MzFjLWE2ZTYtYzYxYzMwMjZkZDc5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"alt="Sherlock" title="Sherlock">
+</a>
+<div class="nombre">Sherlock <span class="rating">⭐ 9.0</span></div>
+</div>
+
+</div>
+
+<!-- The bay harbour butcher line) -->
+<div class="poster">
+
+  <div class="serie" data-genero="crimen">
+<a href="Dexter.html">
+<img src="https://m.media-amazon.com/images/M/MV5BMTQ3YmQ4YzMtOTkyZC00YmM5LThhZjEtM2E0MjFkNTc0OGJhXkEyXkFqcGc@._V1_.jpg"alt="Dexter" title="Dexter">
+</a>
+<div class="nombre">Dexter<span class="rating">⭐ 8.6</span></div>
+</div>
+
+<div class="serie" data-genero="crimen">
+  <a href="Dexter New Blood.html">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGFeGFJ_tv3P43IGHptnptBYkcGLhE42F4jA&s"alt="Dexter New Blood" title="Dexter New Blood">
+</a>
+<div class="nombre">Dexter: New Blood<span class="rating">⭐ 8.0</span></div>
+</div>
+
+<div class="serie" data-genero="crimen">
+<a href="Dexter Resurrection.html">
+<img src="https://m.media-amazon.com/images/M/MV5BMzgxNzUwZTctMzliNi00MDUwLWE4YzctNjgwMDE2OWQwNzMxXkEyXkFqcGc@._V1_.jpg"alt="Dexter Resurrection" title="Dexter Resurrection">
+</a>
+<div class="nombre"> Dexter: Resurrection <span class="rating">⭐ 9.0</span></div>
+</div>
+
+</div>
+
+<!-- Netflix nfila) -->
+<div class="poster">
+
+  <div class="serie" data-genero="crimen">
+<a href="Dexter Original Sin.html">
+<img src="https://m.media-amazon.com/images/M/MV5BYTVlZjNhYjktMWYyNy00MmYyLTk3ZjctMDQwMWIwYjdkODc3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"alt="Dexter Original Sin" title="Dexter Original Sin">
+</a>
+<div class="nombre">Dexter: Original Sin<span class="rating">⭐ 8.2</span></div>
+</div>
+
+<div class="serie" data-genero="aventura">
+<a href="One Piece live action.html">
+<img src="https://m.media-amazon.com/images/M/MV5BNDk5MDFlYjYtZjQ5ZS00ZjhkLWJkYmMtYzhmZjkyOWExY2M3XkEyXkFqcGc@._V1_.jpg"alt="One Piece (live action)" title="One Piece (live action)">
+</a>
+<div class="nombre">One Piece (live action) <span class="rating">⭐ 8.3</span></div>
+</div>
+
+<div class="serie" data-genero="superheroes">
+<a href="The Umbrella Academy.html">
+<img src="https://m.media-amazon.com/images/M/MV5BMzlmMmIxODItYzBjNC00YjMwLWIwOTAtNzVlMTBlNTNkMjZjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"alt="The Umbrella Academy" title="The Umbrella Academy">
+</a>
+<div class="nombre">The Umbrella Academy  <span class="rating">⭐ 7.8</span></div>
+</div>
+
+</div>
+
+<!-- Tercera fila) --> 
+
+<div class="poster">
+
+  <div class="serie" data-genero="crimen">
+<a href="Peaky Blinders.html">
+<img src="https://i.pinimg.com/736x/32/33/56/32335609051e02ae5adffef2318434f9.jpg"alt="Peaky Blinders" title="Peaky Blinders">
+</a>
+<div class="nombre">Peaky Blinders<span class="rating">⭐ 8.7</span></div>
+</div>
+
+<div class="serie" data-genero="terror">
+<a href="Stranger Things.html">
+<img src="https://i.pinimg.com/474x/54/22/c8/5422c847c8deae5aab537a6e224d6641.jpg"alt="Stranger Things" title="Stranger Things">
+</a>
+<div class="nombre">Stranger Things <span class="rating">⭐ 8.6</span></div>
+</div>
+
+<div class="serie" data-genero="aventura">
+<a href="Cobra Kai.html">
+<img src="https://m.media-amazon.com/images/M/MV5BYjA3NDkwNzktNjJkYi00ODNhLWFhYzQtYzk5NjU4MDM0OWZmXkEyXkFqcGc@._V1_.jpg"alt="Cobra Kai" title="Cobra Kai">
+</a>
+<div class="nombre">Cobra Kai  <span class="rating">⭐ 8.4</span></div>
+</div>
+
+</div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+
+  <p>Email: sbrindisi08@sanjoserosario.com.ar</p>
+  <p>Instagram: spiderbr08</p>
+  <p>Facebook: sbrindisi08@sanjoserosario.com.ar</p>
+  <p>GitHub:
+    <a href="https://github.com/">Mi GitHub</a>
+  </p>
+</section>
+
+<footer>
+  <p>Pagina creada por Brindisi - 2026</p>
+</footer>
+
+</main>
+</body>
+
+</html>
